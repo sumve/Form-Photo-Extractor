@@ -1,0 +1,89 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# ===============================
+# Virtual environments
+# ===============================
+venv/
+.venv/
+env/
+ENV/
+
+# ===============================
+# Environment variables / secrets
+# ===============================
+.env
+.env.*
+
+# ===============================
+# Output data (generated)
+# ===============================
+output/
+output/**
+dataSet/input_forms/**
+dataSet/raw_uploads/**
+dataSet/processed/**
+dataSet/debug/**
+
+# ===============================
+# Images & media (generated)
+# ===============================
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# EXCEPTION: keep sample assets if you want
+!assets/**
+!assets/sample_forms/**
+!assets/sample_photos/**
+
+# ===============================
+# OCR / logs
+# ===============================
+*.log
+logs/
+
+# ===============================
+# Jupyter
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ===============================
+# OS junk
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Temporary files
+# ===============================
+*.tmp
+*.bak
+*.swp
+*.lock
+
+# ===============================
+# Cache
+# ===============================
+.cache/
+.mypy_cache/
+.pytest_cache/
